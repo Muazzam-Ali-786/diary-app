@@ -1,0 +1,25 @@
+{
+  "name": "DiaryFlow",
+  "short_name": "DiaryFlow",
+  "description": "A modern diaries management PWA with offline support and rich editor features.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#090b18",
+  "background_color": "#090b18",
+  "categories": ["productivity", "lifestyle", "journaling"],
+  "icons": [
+    {
+      "src": "icons/icon-192x192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512x512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

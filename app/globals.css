@@ -1,0 +1,13 @@
+@import "./styles.css";
+
+/* Hide native vertical scrollbar while preserving scrolling */
+html, body, #__next {
+	-ms-overflow-style: none; /* IE and Edge */
+	scrollbar-width: none; /* Firefox */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+#__next::-webkit-scrollbar {
+	display: none; /* Safari and Chrome */
+}

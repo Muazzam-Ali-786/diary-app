@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #090b18;
+  color: #f8fafc;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: radial-gradient(circle at top, rgba(96, 165, 250, 0.08), transparent 20%),
+    radial-gradient(circle at 20% 20%, rgba(139, 92, 246, 0.18), transparent 15%),
+    linear-gradient(180deg, #02040b 0%, #090b18 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(99, 102, 241, 0.28);
+}
+
+.rich-editor {
+  min-height: 220px;
+  border-radius: 1.5rem;
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  background: rgba(15, 23, 42, 0.85);
+  padding: 1rem;
+  color: #e2e8f0;
+}
+
+.rich-editor[contenteditable="true"]:focus {
+  outline: 2px solid rgba(99, 102, 241, 0.45);
+}
+
+.blur-panel {
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.nav-backdrop {
+  background: rgba(15, 23, 42, 0.88);
+  backdrop-filter: blur(20px);
+}
+
+.toast-enter {
+  opacity: 0;
+  transform: translateY(18px);
+}
+
+.toast-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 220ms ease;
+}
+
+.toast-exit {
+  opacity: 1;
+}
+
+.toast-exit-active {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 180ms ease;
+}
